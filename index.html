@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yigit Taha - Computer Science Student Portfolio">
+    <meta name="author" content="Yigit Taha">
+    <title>Yigit Taha | Portfolio</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://use.fontawesome.com/releases/v6.4.0/js/all.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#favourites" class="nav-link">Favourites</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">My Portfolio</p>
+                <h1 class="hero-name">Yigit Dipcin</h1>
+                <p class="hero-title">Software Developer</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/yigitdipcin" target="_blank" class="social-link"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/yi%C4%9Fit-taha-dip%C3%A7in-b2671028b/" target="_blank"
+                        class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="hero-avatar">
+                        <img src="mm.jpeg" alt="Yigit Dipcin">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p class="about-highlight">Eotvos Lorand University</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Academic Excellence</h3>
+                    <p class="about-highlight">GPA: 4.0+</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Experience</h3>
+                    <p class="about-highlight">3+ Years Full-Stack Developer</p>
+                </div>
+            </div>
+            <div class="about-text glass-card">
+                <p>
+                    I'm a <strong>22-year-old</strong> Computer Science student with a passion for technology and
+                    software development.
+                    Currently in my third year at <strong>Eotvos Lorand University</strong> in Budapest, I've maintained
+                    an exceptional
+                    <strong>GPA of 4.0+</strong> while actively developing my programming skills for 3 years.
+                </p>
+                <p>
+                    My journey in programming began with a curiosity about how software works, and has evolved into a
+                    deep expertise
+                    in modern web technologies. I specialize in building scalable, user-friendly applications using
+                    <strong>JavaScript, Java, Next.js, and Node.js</strong>. I'm always eager to learn new technologies
+                    and take on
+                    challenging projects that push my abilities.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <div class="skill-icon java">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon javascript">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon sql">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon nextjs">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>Next.js</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon nodejs">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon git">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon python">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon springboot">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Spring Boot</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/yigitdipcin/Task1" target="_blank" class="project-link"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>3D Cards</h3>
+                        <p>Interactive 3D card effects with smooth animations and hover transitions.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/yigitdipcin/TASK2" target="_blank" class="project-link"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Parallax</h3>
+                        <p>Stunning parallax scrolling effects creating depth and immersive visual experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section favourites" id="favourites">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Favourites</h2>
+            </div>
+            <div class="favourites-grid">
+                <div class="favourite-card glass-card">
+                    <div class="favourite-header">
+                        <div class="favourite-icon activities">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h3>Activities</h3>
+                    </div>
+                    <ul class="favourite-list">
+                        <li>
+                            <i class="fas fa-futbol"></i>
+                            <span>Football</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-chess"></i>
+                            <span>Chess</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-book"></i>
+                            <span>Reading</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="favourite-card glass-card">
+                    <div class="favourite-header">
+                        <div class="favourite-icon food">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Cuisine</h3>
+                    </div>
+                    <ul class="favourite-list">
+                        <li>
+                            <i class="fas fa-heart"></i>
+                            <span>Turkish Cuisine</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-pizza-slice"></i>
+                            <span>Italian Cuisine</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <span>French Cuisine</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="favourite-card book-feature glass-card">
+                    <div class="book-content">
+                        <div class="book-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="book-info">
+                            <h3>Favourite Book</h3>
+                            <h4>Les Misérables</h4>
+                            <p class="book-author">by Victor Hugo</p>
+                            <p class="book-quote">"Even the darkest night will end and the sun will rise."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>yigitdipcin@gmail.com</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+36 20 560 7504</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Budapest, Hungary</p>
+                    </div>
+                </div>
+                <form class="contact-form glass-card" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/yigitdipcin" target="_blank" class="social-link"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/yi%C4%9Fit-taha-dip%C3%A7in-b2671028b/" target="_blank"
+                        class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
